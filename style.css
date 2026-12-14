@@ -1,0 +1,171 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a75, #2c74b8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+/* Header styling */
+header {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav {
+    margin-bottom: 25px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #8bd3ff;
+}
+
+h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Main login card */
+main {
+    background-color: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Input sections */
+main div {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    color: #263b59;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+/* Links */
+a {
+    color: #2563eb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+/* Sign up section */
+main div:last-child {
+    text-align: center;
+    margin-top: 20px;
+}
+
+main div:last-child > a:first-child {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 11px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+main div:last-child > a:first-child:hover {
+    background-color: #1e40af;
+    text-decoration: none;
+}
+
+p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+/* Google sign-up */
+img {
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+main div:last-child img + a {
+    display: inline-block;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+main div:last-child img + a:hover {
+    background-color: #f1f5f9;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    main {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+}
