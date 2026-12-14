@@ -1,0 +1,439 @@
+HTML TAGS AND CSS PROPERTIES USED IN THE LOGIN PAGE
+HTML TAGS USED
+1. <!DOCTYPE html>
+
+Concept: It is a document type declaration that tells the browser that the document uses HTML5.
+
+Why it was used: It ensures that the browser interprets the HTML code using modern HTML standards.
+
+2. <html>
+
+Concept: It is the root element of an HTML document. All other HTML elements are placed inside it.
+
+Why it was used: It contains the entire structure of the login page.
+
+3. <head>
+
+Concept: It contains metadata and information about the HTML document, such as character encoding, page title, and external CSS links.
+
+Why it was used: It provides the necessary information and resources required by the browser.
+
+4. <meta>
+
+Concept: It provides metadata about the HTML document. It does not display visible content on the webpage.
+
+Why it was used: It is used to define character encoding and viewport settings.
+
+5. <title>
+
+Concept: It defines the title of the webpage, which appears in the browser tab.
+
+Why it was used: It provides a title for the login page.
+
+6. <link>
+
+Concept: It is used to connect external resources to an HTML document.
+
+Why it was used: It connects the external CSS file named style.css to the HTML document.
+
+7. <body>
+
+Concept: It contains all the visible content of an HTML webpage.
+
+Why it was used: It contains the navigation bar, heading, login section, and footer.
+
+8. <header>
+
+Concept: It represents the introductory section of a webpage or a particular section.
+
+Why it was used: It contains the navigation bar and the main heading of the login page.
+
+9. <nav>
+
+Concept: It defines a section containing navigation links.
+
+Why it was used: It groups the Home, About, and Contact links together.
+
+10. <ul>
+
+Concept: It creates an unordered list in HTML, which normally displays items with bullet points.
+
+Why it was used: It groups the navigation links into a list.
+
+11. <li>
+
+Concept: It represents an individual item inside an ordered or unordered list.
+
+Why it was used: It represents each navigation item, such as Home, About, and Contact.
+
+12. <a>
+
+Concept: It is called the anchor tag. It is used to create hyperlinks that connect one webpage to another webpage or URL.
+
+Why it was used: It creates navigation links, the Sign Up link, the Log in link, and the Google sign-up link.
+
+13. <h1>
+
+Concept: It defines the main heading of a webpage. It is generally the most important heading.
+
+Why it was used: It displays the main heading "Login Page".
+
+14. <main>
+
+Concept: It represents the main content of a webpage.
+
+Why it was used: It contains the login interface, including input fields and sign-up options.
+
+15. <div>
+
+Concept: It is a generic block-level container used to group HTML elements.
+
+Why it was used: It groups related elements, such as labels and input fields, making them easier to organize and style using CSS.
+
+16. <label>
+
+Concept: It defines a label or description for an input field.
+
+Why it was used: It identifies the purpose of each input field, such as Name, Email, and Password.
+
+17. <input>
+
+Concept: It creates an input field that allows users to enter data.
+
+Why it was used: It collects the user's name, email address, and password.
+
+Different input types are used in the project:
+- type="text": Allows users to enter ordinary text.
+- type="email": Allows users to enter an email address and provides basic browser validation.
+- type="password": Hides the characters entered by the user.
+18. <br>
+
+Concept: It creates a line break in HTML.
+
+Why it was used: It moves the following content to a new line.
+
+19. <p>
+
+Concept: It defines a paragraph of text.
+
+Why it was used: It displays supporting messages such as "Already have an account?" and "Or".
+
+20. <img>
+
+Concept: It is used to display an image on a webpage.
+
+Why it was used: It displays the Google logo beside the Google sign-up link.
+
+21. <footer>
+
+Concept: It represents the footer section of a webpage.
+
+Why it was used: It provides a separate section for footer content. In the current project, the footer is empty.
+HTML ATTRIBUTES USED
+1. lang
+
+Concept: It specifies the language of the HTML document.
+
+Why it was used: lang="en" indicates that the webpage is written in English.
+
+2. charset
+
+Concept: It specifies the character encoding used by the document.
+
+Why it was used: charset="UTF-8" supports a wide range of characters and symbols.
+
+3. name
+
+Concept: It identifies the type of metadata in a meta element.
+
+Why it was used: It is used with the viewport meta tag to make the webpage responsive on different devices.
+
+4. content
+
+Concept: It specifies the value of a meta element.
+
+Why it was used: It defines the viewport width and initial zoom level.
+
+5. href
+
+Concept: It specifies the destination URL of a hyperlink or the location of an external resource.
+
+Why it was used: It connects webpages and links the external CSS file.
+
+6. rel
+
+Concept: It defines the relationship between the current document and a linked resource.
+
+Why it was used: rel="stylesheet" tells the browser that the linked file contains CSS styling.
+
+7. type
+
+Concept: It specifies the type of input field.
+
+Why it was used: It defines whether the input accepts text, email, or password.
+
+8. id
+
+Concept: It provides a unique identifier for an HTML element.
+
+Why it was used: It identifies individual input fields and allows labels and CSS to target them.
+
+9. for
+
+Concept: It connects a label with an input field through the input's ID.
+
+Why it was used: It associates each label with its corresponding input field.
+
+Note: The values of the for attributes should exactly match the corresponding input IDs. For example, for="name" should be used with id="name".
+
+10. placeholder
+
+Concept: It displays a short hint inside an empty input field.
+
+Why it was used: It guides users about what information they need to enter.
+
+11. src
+
+Concept: It specifies the source location of an image.
+
+Why it was used: It provides the URL of the Google logo.
+
+12. alt
+
+Concept: It provides alternative text for an image if the image cannot be displayed or accessed.
+
+Why it was used: It improves accessibility. The current image has an empty alt attribute. It can be changed to alt="Google" to describe the logo.
+
+13. width
+
+Concept: It specifies the width of an element or image.
+
+Why it was used: It sets the Google logo width to 20 pixels.
+CSS SELECTORS USED
+1. Universal Selector (*)
+
+Concept: It selects all HTML elements on a webpage.
+
+Why it was used: It resets the default margin and padding, applies box-sizing, and sets a common font for the entire webpage.
+
+2. Element Selector
+
+Concept: It selects HTML elements based on their tag names.
+
+Why it was used: It applies common styling to elements such as body, header, nav, h1, main, input, label, p, img, and footer.
+
+3. Descendant Selector (Space)
+
+Concept: It selects an element that is located inside another element, regardless of how deeply nested it is.
+
+Why it was used: For example, nav ul selects the unordered list inside the navigation element. Similarly, main div selects all div elements inside the main section.
+
+4. Child Selector (>)
+
+Concept: It selects an element that is a direct child of another element.
+
+Why it was used: main div:last-child > a:first-child selects the first anchor element directly inside the last div of the main section. It is used to style the Sign Up link like a button.
+
+5. Adjacent Sibling Selector (+)
+
+Concept: It selects an element that immediately follows another element and shares the same parent.
+
+Why it was used: main div:last-child img + a selects the Google sign-up link that comes immediately after the Google logo.
+
+6. Hover Pseudo-class (:hover)
+
+Concept: It applies styling when the mouse pointer moves over an element.
+
+Why it was used: It changes the appearance of navigation links, sign-up links, and other links when users hover over them.
+
+7. Focus Pseudo-class (:focus)
+
+Concept: It applies styling when an input element receives focus.
+
+Why it was used: It highlights the currently active input field so users can easily identify where they are typing.
+
+8. First-child Pseudo-class (:first-child)
+
+Concept: It selects an element that is the first child of its parent.
+
+Why it was used: It selects the first anchor element inside the last div to apply button styling to the Sign Up link.
+
+9. Last-child Pseudo-class (:last-child)
+
+Concept: It selects an element that is the last child of its parent.
+
+Why it was used: It selects the last div inside the main section, which contains the sign-up and Google sign-up options.
+
+10. Media Query (@media)
+
+Concept: A media query allows CSS styles to be applied based on device or viewport characteristics, such as screen width.
+
+Why it was used: @media (max-width: 480px) adjusts the layout for smaller screens, such as mobile phones.
+5. CSS PROPERTIES USED
+1. margin
+
+Concept: It defines the space outside an element's border.
+
+Why it was used: It creates space between different elements and sections of the webpage.
+
+2. padding
+
+Concept: It defines the space between an element's content and its border.
+
+Why it was used: It creates internal spacing inside the login card, input fields, and links.
+
+3. box-sizing
+
+Concept: It determines how the width and height of an element are calculated.
+
+Why it was used: border-box includes padding and border within the specified width, making element sizing easier.
+
+4. font-family
+
+Concept: It specifies the font style used for text.
+
+Why it was used: Arial is selected to give the webpage a clean and readable appearance.
+
+5. min-height
+
+Concept: It defines the minimum height an element can have.
+
+Why it was used: 100vh ensures that the body occupies at least the full height of the browser window.
+
+6. background
+
+Concept: It defines the background of an element.
+
+Why it was used: It applies a linear gradient with different shades of blue to create an attractive background.
+
+7. display
+
+Concept: It determines how an element is displayed and how its layout is handled.
+
+Why it was used: Flexbox is used to arrange and align elements. Block and inline-block are also used to control the display of labels and links.
+
+8. flex-direction
+
+Concept: It defines the direction in which flex items are arranged.
+
+Why it was used: column arranges the main page sections vertically.
+
+9. align-items
+
+Concept: It aligns flex items along the cross axis.
+
+Why it was used: center horizontally aligns the page sections in the body layout.
+
+10. justify-content
+
+Concept: It controls the alignment of flex items along the main axis.
+
+Why it was used: center centers the content vertically in the body and horizontally in the navigation bar.
+
+11. width
+
+Concept: It defines the width of an element.
+
+Why it was used: 100% allows elements to use the available width of their parent container.
+
+12. max-width
+
+Concept: It defines the maximum width an element can occupy.
+
+Why it was used: It prevents the login card and header from becoming too wide on larger screens.
+
+13. text-align
+
+Concept: It controls the horizontal alignment of text inside an element.
+
+Why it was used: It centers the heading and sign-up section.
+
+14. gap
+
+Concept: It defines the space between items in a flex or grid container.
+
+Why it was used: It creates equal spacing between navigation links.
+
+15. list-style
+
+Concept: It controls the appearance of list markers such as bullets and numbers.
+
+Why it was used: none removes the default bullets from the navigation list.
+
+16. color
+
+Concept: It defines the color of text and other foreground content.
+
+Why it was used: It applies different colors to headings, links, labels, and paragraphs.
+
+17. text-decoration
+
+Concept: It controls decorative lines applied to text.
+
+Why it was used: none removes the default underline from links, while underline adds an underline when users hover over links.
+
+18. font-size
+
+Concept: It defines the size of text.
+
+Why it was used: It maintains appropriate text sizes for headings, navigation links, labels, and paragraphs.
+
+19. transition
+
+Concept: It controls how smoothly CSS property changes occur over a specified time.
+
+Why it was used: It creates smooth visual effects when users hover over links or focus on input fields.
+
+20. background-color
+
+Concept: It sets the background color of an element.
+
+Why it was used: It gives the login card a white background and provides background colors for the Sign Up button.
+
+21. border-radius
+
+Concept: It defines the roundness of an element's corners.
+
+Why it was used: It gives the login card, input fields, and buttons rounded corners.
+
+22. box-shadow
+
+Concept: It adds a shadow effect around an element.
+
+Why it was used: It creates a shadow around the login card, making it visually separate from the background. It also highlights focused input fields.
+
+23. font-weight
+
+Concept: It controls the thickness or boldness of text.
+
+Why it was used: It makes labels and important links bold and more noticeable.
+
+24. border
+
+Concept: It defines the border around an element, including its width, style, and color.
+
+Why it was used: It creates borders around input fields and the Google sign-up link.
+
+25. outline
+
+Concept: It controls the outline drawn outside an element's border.
+
+Why it was used: outline: none removes the default browser outline from input fields. Custom focus styling is provided using border-color and box-shadow.
+
+26. border-color
+
+Concept: It specifies the color of an element's border.
+
+Why it was used: It changes the input field border to blue when the field receives focus.
+
+27. vertical-align
+
+Concept: It controls the vertical alignment of inline or inline-block elements.
+
+Why it was used: It aligns the Google logo properly with the text beside it.
+
+28. margin-right
+
+Concept: It defines the space on the right side of an element.
+
+Why it was used: It creates space between the Google logo and the Google sign-up link.
