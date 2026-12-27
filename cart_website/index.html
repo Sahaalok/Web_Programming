@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <button id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <h1>MyShop</h1>
+    <button id="cartBtn">🛒 Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <!-- Hamburger menu -->
+  <nav id="menu">
+    <h2>Categories</h2>
+    <ul id="categoryList"></ul>
+  </nav>
+
+  <main>
+    <h2 id="categoryTitle"></h2>
+    <div id="products"></div>
+  </main>
+
+  <!-- Cart panel -->
+  <aside id="cart">
+    <div class="cart-head">
+      <h2>Your Cart</h2>
+      <button id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-foot">
+      <p>Total: <strong>Rs. <span id="cartTotal">0</span></strong></p>
+      <button id="clearCart">Clear Cart</button>
+    </div>
+  </aside>
+
+  <div id="overlay"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
